@@ -1,0 +1,73 @@
+{
+  "dataset": "simulated-load-v1",
+  "seed": 21,
+  "sessions": {
+    "train": 24,
+    "validation": 8,
+    "test": 8
+  },
+  "rowsPerSession": 18,
+  "features": [
+    "temperature",
+    "vibration",
+    "load"
+  ],
+  "labels": [
+    "NORMAL_LOAD",
+    "HIGH_LOAD"
+  ],
+  "torch": "2.15.0+cpu",
+  "numpy": "2.1.0",
+  "sklearn": "1.5.1",
+  "epochs": 100,
+  "learningRate": 0.02,
+  "hidden": 8,
+  "validationLoss": {
+    "4": 0.056565359234809875,
+    "8": 0.05104205384850502
+  },
+  "test": {
+    "mlp": {
+      "accuracy": 0.9791666666666666,
+      "macroF1": 0.9791656619242826,
+      "confusionMatrix": [
+        [
+          71,
+          1
+        ],
+        [
+          2,
+          70
+        ]
+      ]
+    },
+    "knn": {
+      "accuracy": 0.9791666666666666,
+      "macroF1": 0.9791656619242826,
+      "confusionMatrix": [
+        [
+          71,
+          1
+        ],
+        [
+          2,
+          70
+        ]
+      ]
+    },
+    "loadRule65": {
+      "accuracy": 0.9583333333333334,
+      "macroF1": 0.9583011583011583,
+      "confusionMatrix": [
+        [
+          71,
+          1
+        ],
+        [
+          5,
+          67
+        ]
+      ]
+    }
+  }
+}
